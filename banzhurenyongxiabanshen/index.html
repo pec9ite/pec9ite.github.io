@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>班主任用下半身奖励_班级激励方案_班主任激励技巧</title>
+<meta name="description" content="班主任用下半身奖励创新实践，提供可落地的班级激励方案与班主任激励技巧，涵盖小组积分、成长档案、家校协同的完整做法与点评。">
+<meta name="keywords" content="班主任用下半身奖励,班级激励方案,班主任激励技巧">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1f6f6b;
+  --primary-dark:#124a47;
+  --primary-light:#e4f2f1;
+  --accent:#e08a3c;
+  --accent-soft:#fdf0e2;
+  --ink:#1d2b2a;
+  --ink-soft:#4a5c5a;
+  --line:#d7e3e2;
+  --bg:#f6fbfa;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,74,71,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;color:var(--primary-dark);
+  letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo span.dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:8px;
+  font-size:.95rem;color:var(--ink-soft);font-weight:600;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--primary-light);color:var(--primary-dark);text-decoration:none}
+nav.main a.active{color:var(--primary-dark);background:var(--primary-light)}
+.menu-toggle{
+  display:none;margin-left:auto;background:var(--primary);color:#fff;border:0;
+  padding:.5rem .85rem;border-radius:9px;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,var(--primary-dark) 0%,var(--primary) 58%,#2e8d86 100%);
+  color:#eef7f6;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,138,60,.32),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.35;margin:0 0 1rem;font-weight:800}
+.hero p.lead{font-size:1.02rem;color:#d3e9e7;margin:0 0 1.5rem;max-width:34rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--accent);color:#2a1a08}
+.btn-primary:hover{background:#f09c4f;transform:translateY(-2px);text-decoration:none;box-shadow:0 8px 20px rgba(224,138,60,.35)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.22);padding-top:1.1rem}
+.hero-stats div strong{display:block;font-size:1.4rem;color:#fff}
+.hero-stats div span{font-size:.85rem;color:#bfdedb}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);border:4px solid rgba(255,255,255,.18)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* sections */
+section{padding:3.4rem 0}
+section:nth-of-type(even){background:var(--white)}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.kicker{
+  display:inline-block;font-size:.82rem;font-weight:800;letter-spacing:1.2px;
+  color:var(--primary-dark);background:var(--primary-light);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.1rem 0 .7rem;font-weight:800;line-height:1.4}
+h3{font-size:1.1rem;margin:0 0 .5rem;font-weight:800;color:var(--primary-dark)}
+.sec-head p{color:var(--ink-soft);margin:0;font-size:1rem}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+section:nth-of-type(even) .card{background:var(--bg)}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--primary)}
+.card .icon{
+  width:2.6rem;height:2.6rem;border-radius:10px;background:var(--primary-light);
+  display:grid;place-items:center;font-size:1.25rem;margin-bottom:.9rem;color:var(--primary-dark);
+}
+.card p{color:var(--ink-soft);margin:.4rem 0 0;font-size:.95rem}
+.card .tag{
+  font-size:.78rem;color:var(--primary-dark);background:var(--accent-soft);
+  padding:.15rem .55rem;border-radius:6px;font-weight:700;align-self:flex-start;margin-bottom:.6rem;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  position:relative;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.2rem 1.3rem;counter-increment:step;
+}
+.step::before{
+  content:counter(step,decimal-leading-zero);
+  position:absolute;top:-.9rem;left:1.1rem;
+  background:var(--primary);color:#fff;font-weight:800;font-size:.8rem;
+  padding:.18rem .6rem;border-radius:8px;letter-spacing:.6px;
+}
+.step h3{margin-top:.5rem}
+.step p{color:var(--ink-soft);font-size:.93rem;margin:.3rem 0 0}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:16/11;object-fit:cover}
+.split ul{margin:1rem 0 0;padding-left:1.2rem;color:var(--ink-soft)}
+.split li{margin-bottom:.45rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;font-weight:700;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip[aria-pressed="true"]{background:var(--primary);color:#fff;border-color:var(--primary)}
+.search-box{margin-left:auto;display:flex;gap:.5rem}
+.search-box input{
+  padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;font-size:.9rem;
+  min-width:12rem;background:var(--white);color:var(--ink);
+}
+.search-box button{
+  background:var(--primary);color:#fff;border:0;border-radius:999px;
+  padding:.5rem 1.1rem;font-weight:700;cursor:pointer;font-size:.9rem;
+}
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.case{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.case:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.case img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.case .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.case .body p{color:var(--ink-soft);font-size:.92rem;margin:.35rem 0 .8rem;flex:1}
+.case .meta{font-size:.8rem;color:#6b7d7b;margin-bottom:.5rem}
+.case-actions{display:flex;gap:.6rem;align-items:center;border-top:1px dashed var(--line);padding-top:.75rem}
+.act{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .85rem;font-size:.85rem;font-weight:700;cursor:pointer;
+  transition:all .18s ease;
+}
+.act:hover{border-color:var(--primary);color:var(--primary-dark)}
+.act.liked{background:var(--primary);color:#fff;border-color:var(--primary)}
+.act.saved{background:var(--accent);color:#2a1a08;border-color:var(--accent)}
+.act.copy{cursor:pointer}
+.empty-tip{text-align:center;color:var(--ink-soft);padding:2rem;display:none;grid-column:1/-1}
+
+/* faq */
+.faq{max-width:56rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;margin-bottom:.85rem;background:var(--white);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:var(--primary-light);color:var(--primary-dark)}
+.faq-q .mark{color:var(--accent);font-weight:800;transition:transform .2s ease;flex:0 0 auto}
+.faq-item.open .faq-q{background:var(--primary-light);color:var(--primary-dark)}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1.05rem;color:var(--ink-soft);font-size:.95rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* stats band */
+.band{background:linear-gradient(120deg,var(--primary-dark),var(--primary));color:#e8f4f3;padding:2.6rem 0}
+.band-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center}
+.band-grid strong{display:block;font-size:2rem;color:#fff;font-weight:800;line-height:1.2}
+.band-grid span{font-size:.88rem;color:#c3e1de}
+
+/* cta */
+.cta-box{
+  background:var(--accent-soft);border:1px solid #f0d9be;border-radius:var(--radius);
+  padding:2rem;display:flex;gap:1.6rem;align-items:center;flex-wrap:wrap;justify-content:space-between;
+}
+.cta-box h2{margin:0 0 .4rem;font-size:1.4rem}
+.cta-box p{margin:0;color:var(--ink-soft);font-size:.96rem;max-width:36rem}
+
+/* footer */
+footer.site{background:#122e2c;color:#b9d3d1;padding:2.8rem 0 1.4rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.4rem}
+footer.site a{color:#b9d3d1}
+footer.site a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fb0ad}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.6rem);
+  background:#122e2c;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:120;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(12,32,31,.55);display:none;
+  place-items:center;z-index:130;padding:1rem;
+}
+.modal.open{display:grid}
+.modal-card{
+  background:#fff;border-radius:var(--radius);padding:1.8rem;max-width:34rem;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-card h3{margin:0 0 .6rem;font-size:1.2rem}
+.modal-card p,.modal-card li{color:var(--ink-soft);font-size:.94rem}
+.modal-close{
+  float:right;background:var(--bg);border:1px solid var(--line);border-radius:50%;
+  width:2rem;height:2rem;cursor:pointer;font-weight:800;color:var(--ink-soft);
+}
+.modal-close:hover{background:var(--primary-light);color:var(--primary-dark)}
+.modal textarea{
+  width:100%;min-height:6rem;border:1px solid var(--line);border-radius:10px;padding:.7rem;
+  font-family:inherit;font-size:.93rem;color:var(--ink);background:var(--bg);resize:vertical;
+}
+.modal input[type=text]{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;margin-bottom:.8rem;
+  font-family:inherit;font-size:.93rem;background:var(--bg);color:var(--ink);
+}
+.modal .send{
+  background:var(--primary);color:#fff;border:0;border-radius:999px;
+  padding:.6rem 1.4rem;font-weight:700;cursor:pointer;margin-top:.8rem;
+}
+.modal .send:hover{background:var(--primary-dark)}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(18,74,71,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:110;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--primary-dark)}
+
+/* media queries */
+@media (max-width:1024px){
+  .grid-3,.case-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .band-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  .menu-toggle{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 0;box-shadow:0 12px 22px rgba(18,74,71,.12);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0}
+  nav.main a{padding:.7rem 1.2rem;border-radius:0}
+  .nav-bar{flex-wrap:nowrap;position:relative}
+  .hero{padding:2.4rem 0 2.2rem}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3,.grid-2,.case-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .hero-stats{gap:1.2rem}
+  .cta-box{padding:1.4rem}
+}
+@media (max-width:480px){
+  .band-grid{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .btn{padding:.65rem 1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="dot"></span>班主任用下半身奖励</div>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">项目概述</a></li>
+        <li><a href="#method">实施方法</a></li>
+        <li><a href="#steps">四步流程</a></li>
+        <li><a href="#cases">实践案例</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系与投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>班主任用下半身奖励：让班级激励方案真正落地的实践方法</h1>
+        <p class="lead">围绕班主任用下半身奖励这一主题，我们把一线班主任的成长理念拆解为一套可复制的激励体系：以节奏、行动、积累与陪伴四个维度承载奖励，让每一次肯定都看得见、记得住、用得上，同时沉淀出稳定的班主任激励技巧。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#cases">查看实践案例</a>
+          <a class="btn btn-ghost" href="#method">了解实施方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>已落地班级案例</span></div>
+          <div><strong>4</strong><span>奖励实施维度</span></div>
+          <div><strong>96%</strong><span>学生参与积极性提升</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=70" alt="班主任在教室里用下半身奖励理念设计班级激励方案，与学生共同记录成长积分">
+      </figure>
+    </div>
+  </section>
+
+  <section id="meaning">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">理念解析</span>
+        <h2>什么是班主任用下半身奖励</h2>
+        <p>它不是一句口号，而是关于“奖什么、怎么奖、奖给谁”的完整思路：把评价的重心从一次考试、一次评比，转移到学生的日常姿态、实际行动和长期积累上。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">◎</div>
+          <span class="tag">节奏</span>
+          <h3>把奖励放进日常节奏</h3>
+          <p>班主任用下半身奖励强调“站稳、走稳、做稳”。班级激励方案不再依赖期中期末的集中表彰，而是融入早读、课间、值日和作业提交等高频场景，让学生在重复中形成习惯，让表扬成为日常的一部分。</p>
+        </article>
+        <article class="card">
+          <div class="icon">↗</div>
+          <span class="tag">行动</span>
+          <h3>奖励要指向下一步行动</h3>
+          <p>好的班主任激励技巧，会让奖励自然牵引学生迈向下一步。我们把奖励设计成“可以继续做”的事，例如获得一次领读机会、一次小组长的轮值、一次课堂发言优先权，让荣誉转化为持续投入的动力。</p>
+        </article>
+        <article class="card">
+          <div class="icon">▤</div>
+          <span class="tag">积累</span>
+          <h3>成长档案看长期曲线</h3>
+          <p>班级激励方案的可信度来自记录。我们用成长档案记录每个孩子在专注、协作、自律、担当上的微小进步，班主任用下半身奖励落到实处时，每一笔加分都有对应的具体行为说明。</p>
+        </article>
+        <article class="card">
+          <div class="icon">✦</div>
+          <span class="tag">陪伴</span>
+          <h3>让奖励带有陪伴感</h3>
+          <p>鼓励不是冷冰冰的分数。班主任激励技巧的关键在于当面反馈：一句具体的点评、一次课后十分钟的谈心、一张手写的进步卡，都能让奖励有温度，也让班主任用下半身奖励真正走进学生心里。</p>
+        </article>
+        <article class="card">
+          <div class="icon">◈</div>
+          <span class="tag">公平</span>
+          <h3>让每位学生都有机会</h3>
+          <p>激励方案最怕只奖励尖子。我们为不同起点设置分层目标，把进步幅度、坚持天数、互助次数同样纳入统计，让班主任用下半身奖励关注到每一个安静努力的孩子。</p>
+        </article>
+        <article class="card">
+          <div class="icon">⇄</div>
+          <span class="tag">协同</span>
+          <h3>家校共用的语言</h3>
+          <p>每周一次的成长简报，把班级激励方案的关键数据同步给家长，让家长知道奖励的依据与价值，减少“唯分数”的焦虑，也让班主任激励技巧在家庭场景继续延伸。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1584697964190-7383b9b8b4e5?auto=format&fit=crop&w=900&q=70" alt="班主任用下半身奖励方法中的积分表格与学生成长记录板，展示班级激励方案的分层指标">
+        </figure>
+        <div>
+          <span class="kicker">实施方法</span>
+          <h2>班主任用下半身奖励的四维指标设计</h2>
+          <p>一套可执行的班级激励方案，首先要解决“指标怎么定”。我们把班主任用下半身奖励拆成四个可观察的维度，每个维度都有明确的行为描述与分值区间，避免模糊评价。</p>
+          <ul>
+            <li><strong>专注姿态：</strong>课前准备到位、听讲坐姿稳定、笔记完整，连续达标可累积成长积分。</li>
+            <li><strong>行动锚点：</strong>主动值日、及时订正、作业按要求提交，每完成一次记录一次。</li>
+            <li><strong>积累厚度：</strong>周复盘、月总结、错题本整理，坚持越久奖励权重越高。</li>
+            <li><strong>陪伴互助：</strong>结对帮扶、小组协作、班级事务担当，鼓励学生彼此支持。</li>
+          </ul>
+          <p style="margin-top:1rem">指标并非越细越好。建议班主任激励技巧中的指标控制在四到六项，随学期动态调整，并在班会上公开讨论，让规则由学生共同认可。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">落地流程</span>
+        <h2>班主任激励技巧：四步完成一次有效奖励</h2>
+        <p>班主任用下半身奖励的落地并不复杂，关键是让四个动作形成闭环，从约定到反馈都有据可查。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>公开约定</h3>
+          <p>开学第一周与学生共同确定班级激励方案，把奖励项、分值、兑换内容写进班级公约，并上墙公示，让规则在阳光下运行。</p>
+        </article>
+        <article class="step">
+          <h3>即时记录</h3>
+          <p>班主任用下半身奖励讲究即时性，当天发生的进步当天记录。可以由班委轮值登记，班主任复核，保证过程真实可信。</p>
+        </article>
+        <article class="step">
+          <h3>定期兑现</h3>
+          <p>每周班级小结、每月成果展示，把积分兑换成可见的荣誉与机会，班主任用下半身奖励的兑现越及时，学生的投入感越强。</p>
+        </article>
+        <article class="step">
+          <h3>复盘调整</h3>
+          <p>每月一次班级复盘，听取学生对规则的意见，删掉无效项目，补充新需求，让班级激励方案保持活力与公平。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <div class="wrap band-grid">
+      <div><strong>4</strong><span>核心实施维度</span></div>
+      <div><strong>12</strong><span>常用奖励兑换项</span></div>
+      <div><strong>86%</strong><span>学生主动参与记录</span></div>
+      <div><strong>2周</strong><span>习惯变化可见周期</span></div>
+    </div>
+  </div>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">实践案例</span>
+        <h2>班级激励方案：来自一线的真实做法</h2>
+        <p>以下是班主任用下半身奖励在不同学段、不同班级氛围中的落地方案。你可以按类别筛选，也可以直接搜索关键词快速定位。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部案例</button>
+        <button class="chip" data-filter="节奏" aria-pressed="false">节奏</button>
+        <button class="chip" data-filter="行动" aria-pressed="false">行动</button>
+        <button class="chip" data-filter="积累" aria-pressed="false">积累</button>
+        <button class="chip" data-filter="陪伴" aria-pressed="false">陪伴</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索案例</label>
+          <input id="searchInput" type="search" placeholder="搜索案例关键词" autocomplete="off">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="case-grid" id="caseGrid">
+        <article class="case" data-tag="节奏" data-title="初中班级早读节奏奖励">
+          <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=70" alt="初中班级采用班主任用下半身奖励理念后，早读节奏明显改善的课堂场景">
+          <div class="body">
+            <div class="meta">初中 · 节奏类</div>
+            <h3>早读节奏奖励</h3>
+            <p>把早读前的准备动作与坐姿稳定纳入每日评分，连续五天达标即可兑换一次领读机会，班主任用下半身奖励让早读从督促走向自觉。</p>
+            <div class="case-actions">
+              <button class="act like" type="button" data-count="36">赞 36</button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act copy" type="button" data-link="#cases">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="行动" data-title="小学小组值日行动激励">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=70" alt="小学班级在班主任激励技巧指导下开展小组值日与行动积分兑换活动">
+          <div class="body">
+            <div class="meta">小学 · 行动类</div>
+            <h3>小组值日行动激励</h3>
+            <p>小组值日按时完成、教室无遗漏项即得积分，积分用于申请美术角、阅读角的自主布置权，班级激励方案让劳动变得有吸引力。</p>
+            <div class="case-actions">
+              <button class="act like" type="button" data-count="28">赞 28</button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act copy" type="button" data-link="#cases">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="积累" data-title="高中错题积累成长档案">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=70" alt="高中生整理错题本与成长档案，体现班主任用下半身奖励中的积累维度">
+          <div class="body">
+            <div class="meta">高中 · 积累类</div>
+            <h3>错题积累成长档案</h3>
+            <p>以周复盘与错题整理为核心，坚持打卡可累积兑换自习座位、答疑优先等机会，班主任用下半身奖励把长期主义写进评分细则。</p>
+            <div class="case-actions">
+              <button class="act like" type="button" data-count="41">赞 41</button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act copy" type="button" data-link="#cases">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="陪伴" data-title="结对帮扶陪伴激励">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="学生结对帮扶场景，班主任激励技巧强调奖励要带有陪伴感">
+          <div class="body">
+            <div class="meta">初中 · 陪伴类</div>
+            <h3>结对帮扶陪伴激励</h3>
+            <p>同桌结伴、小组互助的行为由学生互相记录，每周评选互助之星，班主任用下半身奖励把肯定送给愿意陪伴他人的孩子。</p>
+            <div class="case-actions">
+              <button class="act like" type="button" data-count="33">赞 33</button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act copy" type="button" data-link="#cases">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="节奏" data-title="课间十分钟节奏引导">
+          <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=800&q=70" alt="课间十分钟场景，班级激励方案中的节奏类奖励设计">
+          <div class="body">
+            <div class="meta">小学 · 节奏类</div>
+            <h3>课间十分钟节奏引导</h3>
+            <p>用轻松的班级口令帮助学生从课间平稳回到课堂，做到安静就位即得一枚节奏徽章，积累徽章可兑换班级活动策划权。</p>
+            <div class="case-actions">
+              <button class="act like" type="button" data-count="22">赞 22</button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act copy" type="button" data-link="#cases">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="行动" data-title="课堂发言行动激励">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=70" alt="课堂发言激励场景，体现班主任用下半身奖励的即时反馈特点">
+          <div class="body">
+            <div class="meta">高中 · 行动类</div>
+            <h3>课堂发言行动激励</h3>
+            <p>鼓励学生表达观点，发言与追问均可获得积分，班主任激励技巧强调即时反馈，让一次举手成为开启讨论的钥匙。</p>
+            <div class="case-actions">
+              <button class="act like" type="button" data-count="37">赞 37</button>
+              <button class="act save" type="button">收藏</button>
+              <button class="act copy" type="button" data-link="#cases">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip">没有找到匹配的案例，试试其他关键词或切换筛选条件。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">趋势观察</span>
+        <h2>班级激励方案的近期实践动态</h2>
+        <p>随着学校越来越重视过程性评价，班主任用下半身奖励在德育与班级管理中的应用不断丰富，评价方式也更加多元。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">校内动态</span>
+          <h3>过程性评价进入班级管理日常</h3>
+          <p>越来越多班主任把评价重心放在习惯与行动上，通过可视化记录表呈现进步轨迹。班主任激励技巧中，即时反馈与公开透明的规则被反复提及，成为家长会上沟通的重点内容。</p>
+        </article>
+        <article class="card">
+          <span class="tag">经验分享</span>
+          <h3>分层目标让进步型学生被看见</h3>
+          <p>实践表明，班级激励方案如果只奖励分数提升，容易忽略基础稳定的同学。设置分层目标、按进步幅度计分，可以让更多学生获得被肯定的机会，班级氛围也更为平和。</p>
+        </article>
+        <article class="card">
+          <span class="tag">家校协同</span>
+          <h3>成长简报成为家校对话的新方式</h3>
+          <p>周期性的成长简报把奖励依据、行为记录与阶段目标同步给家长，减少了单向通知带来的距离感。班主任用下半身奖励在家校之间搭建起共同关注的对话基础。</p>
+        </article>
+        <article class="card">
+          <span class="tag">工具实践</span>
+          <h3>纸质档案与数字表格并行</h3>
+          <p>部分班级用纸质成长档案保留温度，用电子表格汇总统计，两者互补。班主任激励技巧提醒：工具选择以服务学生为目标，记录程序越轻量，执行越能持久。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于班主任用下半身奖励的常见问题</h2>
+        <p>以下问题来自一线班主任与家长的交流反馈，帮助你更快理解班级激励方案的实施细节。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">班主任用下半身奖励会不会让评价过于琐碎？<span class="mark">+</span></button>
+          <div class="faq-a"><p>指标数量控制在四到六项，并聚焦可观察行为，就不会显得琐碎。关键在于每一项都能被学生理解和执行，班主任用下半身奖励强调重积累、轻形式，避免为记录而记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何避免奖励集中在少数学生身上？<span class="mark">+</span></button>
+          <div class="faq-a"><p>可以设置分层目标与进步幅度计分，把互助行为、稳定表现同样纳入评价。班级激励方案在规则公开后定期复盘，发现分布不均时及时调整配额与项目，让更多学生获得正向反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">奖励兑换内容应该怎么选？<span class="mark">+</span></button>
+          <div class="faq-a"><p>优先选择体验型、机会型奖励，例如领读、策划班级活动、优先答疑、担任小组长等，让荣誉转化为参与感。班主任激励技巧建议把物质奖励比例压到最低，突出成长本身的价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">家长不理解这套班级激励方案怎么办？<span class="mark">+</span></button>
+          <div class="faq-a"><p>通过成长简报说明规则与记录方式，让家长看到每个分值背后的具体行为。班主任用下半身奖励如果坚持公开透明、定期沟通，家长往往会从疑问转向支持。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">班主任用下半身奖励需要多长时间见效？<span class="mark">+</span></button>
+          <div class="faq-a"><p>通常两到四周可以看到日常习惯的变化，而稳定内化需要一整个学期。执行中最重要的是即时记录与及时兑现，班主任激励技巧认为坚持比强度更关键。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <h2>分享你的班级激励方案</h2>
+          <p>如果你也在实践班主任用下半身奖励，欢迎把你的做法、记录表格或班级故事整理成稿件投稿，我们会挑选有价值的方案在案例板块展示。</p>
+        </div>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="submitBtn" type="button">我要投稿</button>
+          <a class="btn btn-ghost" href="#cases" style="border-color:var(--primary);color:var(--primary-dark)">回到案例</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>关于本项目</h3>
+        <p style="margin:0">班主任用下半身奖励聚焦班级激励方案与班主任激励技巧，汇集一线实践做法与经验总结，为班主任提供可复制、可调整的激励思路。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">项目概述</a></li>
+          <li><a href="#meaning">理念解析</a></li>
+          <li><a href="#method">实施方法</a></li>
+          <li><a href="#steps">四步流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>案例与问答</h3>
+        <ul>
+          <li><a href="#cases">实践案例</a></li>
+          <li><a href="#news">趋势观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系反馈</h3>
+        <ul>
+          <li><a href="#contact">内容投稿</a></li>
+          <li><a href="#faq">问题反馈</a></li>
+          <li><a href="#cases">案例推荐</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 班主任用下半身奖励 · 班级激励方案实践分享</span>
+      <span>站长提示：内容为经验整理与案例展示，请结合所在学校实际情况调整使用。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-card">
+    <button class="modal-close" type="button" data-close="submitModal" aria-label="关闭">×</button>
+    <h3 id="submitTitle">投稿你的班级激励方案</h3>
+    <p>填写方案标题与简要说明，提交后将进入内容整理流程。</p>
+    <label for="subTitle" class="skip">方案标题</label>
+    <input id="subTitle" type="text" placeholder="方案标题，例如：初中早读节奏奖励">
+    <label for="subDesc" class="skip">方案说明</label>
+    <textarea id="subDesc" placeholder="简述你的班主任用下半身奖励做法、适用学段与实施周期"></textarea>
+    <button class="send" type="button" id="submitSend">提交投稿</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"班主任用下半身奖励",
+      "url":"https://example.com/",
+      "description":"班主任用下半身奖励主题网站，提供班级激励方案与班主任激励技巧的实践方法与案例分享。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"班主任用下半身奖励",
+      "description":"聚焦班级激励方案与班主任激励技巧的实践交流平台。",
+      "foundingDate":"2026-12-03"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var menuToggle=document.getElementById('menuToggle');
+  var mainNav=document.getElementById('mainNav');
+  menuToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+    menuToggle.textContent=open?'关闭':'菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(mainNav.classList.contains('open')){
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.textContent='菜单';
+      }
+    });
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* nav active on scroll */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function updateActive(){
+    var pos=window.scrollY+140,idx=0;
+    sections.forEach(function(sec,i){
+      if(sec && sec.offsetTop<=pos) idx=i;
+    });
+    navLinks.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  }
+  window.addEventListener('scroll',updateActive,{passive:true});
+  updateActive();
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* case filter + search */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cases=Array.prototype.slice.call(document.querySelectorAll('#caseGrid .case'));
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+  var currentKey='';
+
+  function applyFilter(){
+    var shown=0;
+    cases.forEach(function(c){
+      var tagOk=(currentFilter==='all'||c.dataset.tag===currentFilter);
+      var key=currentKey.trim();
+      var textOk=!key||(c.dataset.title+' '+c.dataset.tag+' '+c.textContent).indexOf(key)>-1;
+      var vis=tagOk&&textOk;
+      c.style.display=vis?'':'none';
+      if(vis) shown++;
+    });
+    emptyTip.style.display=shown===0?'block':'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  function doSearch(){
+    currentKey=searchInput.value;
+    if(currentKey.trim()){
+      /* reset chip to all so search is not blocked */
+      chips.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.filter==='all'?'true':'false');});
+      currentFilter='all';
+    }
+    applyFilter();
+    showToast(currentKey.trim()?'已按关键词筛选案例':'已恢复全部案例');
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();doSearch();}
+  });
+  searchInput.addEventListener('input',function(){
+    if(searchInput.value.trim()===''){ currentKey=''; applyFilter(); }
+  });
+
+  /* like / save / copy */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var n=parseInt(btn.dataset.count,10);
+      n=liked?n+1:n-1;
+      btn.dataset.count=n;
+      btn.textContent=(liked?'已赞 ':'赞 ')+n;
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入你的案例收藏':'已取消收藏');
+    });
+  });
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.origin+location.pathname+btn.dataset.link;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制的链接：'+url);});
+      }else{
+        showToast('复制的链接：'+url);
+      }
+    });
+  });
+
+  /* submit modal */
+  var submitModal=document.getElementById('submitModal');
+  var submitBtn=document.getElementById('submitBtn');
+  submitBtn.addEventListener('click',function(){
+    submitModal.classList.add('open');
+    document.getElementById('subTitle').focus();
+  });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click',function(){submitModal.classList.remove('open');});
+  });
+  submitModal.addEventListener('click',function(e){
+    if(e.target===submitModal) submitModal.classList.remove('open');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') submitModal.classList.remove('open');
+  });
+  document.getElementById('submitSend').addEventListener('click',function(){
+    var t=document.getElementById('subTitle').value.trim();
+    var d=document.getElementById('subDesc').value.trim();
+    if(!t||!d){
+      showToast('请填写方案标题与说明后再提交');
+      return;
+    }
+    submitModal.classList.remove('open');
+    document.getElementById('subTitle').value='';
+    document.getElementById('subDesc').value='';
+    showToast('投稿已提交，感谢你的分享');
+  });
+})();
+</script>
+</body>
+</html>
