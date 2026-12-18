@@ -1,0 +1,901 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>游窑小说网_原创小说在线阅读_免费小说排行榜</title>
+<meta name="description" content="游窑小说网是专注原创网络文学的小说阅读平台，提供玄幻、都市、仙侠、悬疑等免费小说在线阅读、人气排行榜与章节更新，支持手机浏览器清爽阅读。">
+<meta name="keywords" content="游窑小说网,原创小说在线阅读,免费小说排行榜,网络文学平台">
+<meta property="og:title" content="游窑小说网_原创小说在线阅读_免费小说排行榜">
+<meta property="og:description" content="游窑小说网提供玄幻、都市、仙侠、悬疑等原创小说在线免费阅读与实时榜单。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.youyaoxs.com/">
+<style>
+:root{
+  --brand:#3157d5;
+  --brand-2:#6d4bd6;
+  --brand-soft:#eaf0ff;
+  --ink:#1a2233;
+  --ink-2:#3d4a63;
+  --muted:#6a7590;
+  --line:#dfe5f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --ok:#1f8f6a;
+  --warn:#c2650f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,48,110,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid rgba(49,87,213,.55);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;letter-spacing:.5px;color:var(--brand)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+}
+.nav{margin-left:auto;display:flex;gap:.2rem;align-items:center}
+.nav a{
+  padding:.5rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;width:42px;height:38px;align-items:center;justify-content:center;gap:4px;flex-direction:column;
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink-2);border-radius:2px;transition:.2s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+@media (max-width:860px){
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.4rem 1rem 1rem;
+    max-height:0;overflow:hidden;opacity:0;pointer-events:none;
+    transition:max-height .3s ease,opacity .2s ease;
+    box-shadow:var(--shadow);
+  }
+  .nav.open{max-height:70vh;overflow:auto;opacity:1;pointer-events:auto;padding-top:.6rem}
+  .nav a{padding:.75rem .8rem;border-radius:10px}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(109,75,214,.20),transparent 60%),
+    radial-gradient(760px 360px at 6% 110%,rgba(49,87,213,.18),transparent 60%),
+    linear-gradient(180deg,#f3f6ff,#ffffff 78%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  padding:3.2rem 0 3rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand);
+  border-radius:999px;padding:.3rem .85rem;font-size:.82rem;font-weight:700;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--ok);display:block}
+h1{font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.28;margin:.85rem 0 .8rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;max-width:52ch;margin:0 0 1.3rem}
+.search-bar{
+  display:flex;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.4rem .4rem .4rem .9rem;box-shadow:var(--shadow);
+  max-width:520px;
+}
+.search-bar input{
+  flex:1;border:0;background:transparent;padding:.45rem .3rem;font-size:.98rem;color:var(--ink);
+  min-width:0;
+}
+.search-bar input:focus{outline:none}
+.search-bar button{
+  border:0;border-radius:999px;padding:.55rem 1.25rem;font-weight:700;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  transition:filter .2s,transform .2s;
+}
+.search-bar button:hover{filter:brightness(1.08)}
+.search-bar button:active{transform:scale(.97)}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero-stats div{min-width:96px}
+.hero-stats b{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.83rem;color:var(--muted)}
+
+.hero-art{
+  background:#fff;border:1px solid var(--line);border-radius:24px;padding:1rem;
+  box-shadow:var(--shadow);position:relative;
+}
+.hero-art img{border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+.hero-art figcaption{
+  font-size:.83rem;color:var(--muted);padding:.7rem .3rem .2rem;text-align:center;
+}
+.badge-float{
+  position:absolute;left:-8px;bottom:38px;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.55rem .8rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;
+  display:flex;gap:.45rem;align-items:center;color:var(--ok);
+}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.85rem);margin:.2rem 0 .5rem}
+.section-head p{color:var(--muted);margin:0;max-width:70ch;font-size:.96rem}
+.kicker{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem 1rem;border-radius:999px;font-size:.9rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+
+/* book grid */
+.book-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.2rem}
+.book-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.book-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8d5f7}
+.book-cover{position:relative;aspect-ratio:3/4;overflow:hidden;background:#eef2fb}
+.book-cover img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.book-card:hover .book-cover img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(26,34,51,.78);color:#fff;
+  font-size:.72rem;padding:.15rem .55rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.tag.hot{background:rgba(194,101,15,.9)}
+.tag.new{background:rgba(31,143,106,.9)}
+.book-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.book-body h3{font-size:1.02rem;margin:0;line-height:1.4}
+.book-body p{margin:0;font-size:.86rem;color:var(--muted);line-height:1.7}
+.meta-line{display:flex;justify-content:space-between;font-size:.8rem;color:var(--muted)}
+.card-actions{display:flex;gap:.5rem;margin-top:.5rem;align-items:center}
+.btn-ghost{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .8rem;font-size:.82rem;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.btn-ghost[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:700}
+.btn-ghost.liked{background:#fdeef0;border-color:#e2889a;color:#c02747;font-weight:700}
+.empty-hint{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ranking */
+.rank-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.4rem;box-shadow:var(--shadow)}
+.rank-list{list-style:none;margin:0;padding:0;counter-reset:rk}
+.rank-list li{
+  counter-increment:rk;display:flex;gap:1rem;align-items:center;
+  padding:.85rem 0;border-bottom:1px dashed var(--line);
+}
+.rank-list li:last-child{border-bottom:0}
+.rank-list li::before{
+  content:counter(rk);flex:0 0 30px;height:30px;border-radius:9px;display:grid;place-items:center;
+  font-weight:800;font-size:.88rem;background:var(--brand-soft);color:var(--brand);
+}
+.rank-list li:nth-child(1)::before{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff}
+.rank-list li:nth-child(2)::before{background:#e7ecfb;color:var(--brand)}
+.rank-list li:nth-child(3)::before{background:#f2e9ff;color:var(--brand-2)}
+.rank-title{font-weight:700;font-size:.98rem}
+.rank-sub{font-size:.82rem;color:var(--muted)}
+.rank-num{margin-left:auto;font-weight:800;color:var(--brand);font-size:.95rem;white-space:nowrap}
+
+/* two column */
+.cols-2{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.panel h3{margin:.1rem 0 .7rem;font-size:1.1rem}
+.panel p{color:var(--ink-2);font-size:.95rem;margin:0 0 .8rem}
+.panel p:last-child{margin-bottom:0}
+.feature-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.feature-list li{
+  display:flex;gap:.75rem;align-items:flex-start;font-size:.94rem;color:var(--ink-2);
+  background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;
+}
+.feature-list li b{color:var(--brand)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--brand);flex:0 0 auto;margin-top:.55rem}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.timeline li{
+  position:relative;padding-left:1.4rem;border-left:2px solid var(--line);
+  padding-bottom:.3rem;
+}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline time{display:block;font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.4px}
+.timeline strong{display:block;font-size:1rem;margin:.15rem 0 .25rem}
+.timeline p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-weight:700;font-size:.97rem;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ic{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-size:.8rem;transition:transform .25s;
+}
+.faq-q[aria-expanded="true"] .ic{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--ink-2);font-size:.92rem;
+}
+.faq-item.open .faq-a{padding-bottom:1rem}
+.faq-a p{margin:0 0 .6rem}
+.faq-a p:last-child{margin-bottom:0}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#2c47b8,#6d4bd6);
+  border-radius:24px;color:#fff;padding:2.4rem 1.6rem;text-align:center;
+  box-shadow:0 18px 40px rgba(48,70,180,.28);
+}
+.cta h2{font-size:clamp(1.35rem,2.6vw,1.8rem);margin:0 0 .6rem}
+.cta p{margin:0 auto 1.3rem;max-width:60ch;color:rgba(255,255,255,.9);font-size:.96rem}
+.cta-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+.btn-solid{
+  background:#fff;color:var(--brand);border:0;border-radius:999px;padding:.72rem 1.6rem;font-weight:800;
+  transition:transform .2s,box-shadow .2s;
+}
+.btn-solid:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18)}
+.btn-line{
+  background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6);border-radius:999px;
+  padding:.7rem 1.5rem;font-weight:700;transition:.2s;
+}
+.btn-line:hover{background:rgba(255,255,255,.14);border-color:#fff}
+
+/* footer */
+footer.foot{background:#151c2c;color:#b9c3d8;padding:2.6rem 0 1.4rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.foot ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.88rem}
+.foot a:hover{color:#fff}
+.foot .about{font-size:.88rem;line-height:1.85;max-width:38ch}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8b97ae;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1a2233;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0}
+  .cols-2{grid-template-columns:1fr;gap:1.4rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:15.5px}
+  section{padding:2.2rem 0}
+  .hero-stats{gap:1.1rem}
+  .hero-stats b{font-size:1.2rem}
+  .book-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.85rem}
+  .book-body{padding:.75rem}
+  .book-body h3{font-size:.94rem}
+  .book-body p{font-size:.8rem}
+  .badge-float{display:none}
+  .foot-grid{grid-template-columns:1fr}
+  .rank-num{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="游窑小说网 首页">
+      <span class="mark" aria-hidden="true">游</span>游窑小说网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#books">热门书库</a>
+      <a href="#rank">人气榜单</a>
+      <a href="#why">平台特色</a>
+      <a href="#news">更新动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">作者入驻</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow"><i aria-hidden="true"></i>原创网络文学 · 每日更新</span>
+      <h1>在<em>游窑小说网</em>，找到属于你的下一本好小说</h1>
+      <p class="lead">游窑小说网专注原创小说在线阅读，汇聚玄幻、都市、仙侠、悬疑、历史、科幻等十二类题材。我们坚持清爽无干扰的阅读界面、稳定快速的章节加载，以及真实的作者更新节奏，让每一次翻页都值得期待。</p>
+      <form class="search-bar" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="搜索书名、作者或题材，例如：剑、都市、悬疑" aria-label="搜索小说">
+        <button type="submit">搜索</button>
+      </form>
+      <div class="hero-stats">
+        <div><b>12,600+</b><span>在架小说</span></div>
+        <div><b>4,300+</b><span>签约作者</span></div>
+        <div><b>每日 900+</b><span>章节更新</span></div>
+        <div><b>96.4%</b><span>读者回头率</span></div>
+      </div>
+    </div>
+    <figure class="hero-art">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=70" alt="夜晚星空下的雪山与阅读场景，象征游窑小说网的幻想题材作品氛围" loading="lazy" width="800" height="600">
+      <span class="badge-float" aria-hidden="true">● 今日已更新 912 章</span>
+      <figcaption>游窑小说网 · 幻想与都市双主线推荐</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="books">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Book Library</span>
+      <h2>热门书库筛选</h2>
+      <p>按题材快速切换，实时过滤游窑小说网的在架作品。点击卡片上的收藏与点赞按钮，可看到你的操作状态即时变化。</p>
+    </div>
+
+    <div class="filters" id="filters" role="group" aria-label="按题材筛选小说">
+      <button class="chip" aria-pressed="true" data-cat="all">全部</button>
+      <button class="chip" aria-pressed="false" data-cat="玄幻">玄幻</button>
+      <button class="chip" aria-pressed="false" data-cat="都市">都市</button>
+      <button class="chip" aria-pressed="false" data-cat="仙侠">仙侠</button>
+      <button class="chip" aria-pressed="false" data-cat="悬疑">悬疑</button>
+      <button class="chip" aria-pressed="false" data-cat="历史">历史</button>
+      <button class="chip" aria-pressed="false" data-cat="科幻">科幻</button>
+    </div>
+
+    <div class="book-grid" id="bookGrid">
+      <article class="book-card" data-cat="玄幻" data-title="星穹纪元" data-author="青川客">
+        <div class="book-cover">
+          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=500&q=70" alt="《星穹纪元》玄幻小说封面意象：深空星云与蓝色星球" loading="lazy" width="500" height="667">
+          <span class="tag hot">玄幻 · 热门</span>
+        </div>
+        <div class="book-body">
+          <h3>星穹纪元</h3>
+          <p>少年牧星为寻失落星图踏入裂缝，在九重星域之间摸索修行法则。</p>
+          <div class="meta-line"><span>青川客</span><span>连载 · 318 万字</span></div>
+          <div class="card-actions">
+            <button class="btn-ghost like-btn" data-count="342"><span>赞</span> <b class="num">342</b></button>
+            <button class="btn-ghost fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-cat="都市" data-title="深夜十二点的便利店" data-author="林见鹿">
+        <div class="book-cover">
+          <img src="https://images.unsplash.com/photo-1516575334481-f85287c2c82d?auto=format&fit=crop&w=500&q=70" alt="《深夜十二点的便利店》都市小说封面：深夜亮着灯的街角店铺" loading="lazy" width="500" height="667">
+          <span class="tag">都市 · 新作</span>
+        </div>
+        <div class="book-body">
+          <h3>深夜十二点的便利店</h3>
+          <p>一位夜班店长与六位常客，在城市凌晨交换彼此不敢说出口的人生。</p>
+          <div class="meta-line"><span>林见鹿</span><span>连载 · 96 万字</span></div>
+          <div class="card-actions">
+            <button class="btn-ghost like-btn" data-count="208"><span>赞</span> <b class="num">208</b></button>
+            <button class="btn-ghost fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-cat="仙侠" data-title="云舟问道录" data-author="沈砚秋">
+        <div class="book-cover">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=500&q=70" alt="《云舟问道录》仙侠小说封面：云雾缭绕的群山与松林" loading="lazy" width="500" height="667">
+          <span class="tag">仙侠 · 口碑</span>
+        </div>
+        <div class="book-body">
+          <h3>云舟问道录</h3>
+          <p>以舟为剑、以风为经，一位船家少年在三山十二渡之间问取长生。</p>
+          <div class="meta-line"><span>沈砚秋</span><span>连载 · 240 万字</span></div>
+          <div class="card-actions">
+            <button class="btn-ghost like-btn" data-count="467"><span>赞</span> <b class="num">467</b></button>
+            <button class="btn-ghost fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-cat="悬疑" data-title="第九夜书信" data-author="顾沉舟">
+        <div class="book-cover">
+          <img src="https://images.unsplash.com/photo-1516117172878-fd2c41f4a759?auto=format&fit=crop&w=500&q=70" alt="《第九夜书信》悬疑小说封面：昏暗灯光下的信封与手写纸页" loading="lazy" width="500" height="667">
+          <span class="tag hot">悬疑 · 高分</span>
+        </div>
+        <div class="book-body">
+          <h3>第九夜书信</h3>
+          <p>每逢第九夜，收信人总会换一个名字。侦探程溯试图改写这个循环。</p>
+          <div class="meta-line"><span>顾沉舟</span><span>完结 · 128 万字</span></div>
+          <div class="card-actions">
+            <button class="btn-ghost like-btn" data-count="519"><span>赞</span> <b class="num">519</b></button>
+            <button class="btn-ghost fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-cat="历史" data-title="长安市井记" data-author="白鹤川">
+        <div class="book-cover">
+          <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=500&q=70" alt="《长安市井记》历史小说封面：古建筑檐角与黄昏天空" loading="lazy" width="500" height="667">
+          <span class="tag">历史 · 文学</span>
+        </div>
+        <div class="book-body">
+          <h3>长安市井记</h3>
+          <p>从坊间小贩到官仓簿吏，用一册账本写尽盛唐的烟火与凉薄。</p>
+          <div class="meta-line"><span>白鹤川</span><span>连载 · 176 万字</span></div>
+          <div class="card-actions">
+            <button class="btn-ghost like-btn" data-count="183"><span>赞</span> <b class="num">183</b></button>
+            <button class="btn-ghost fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-cat="科幻" data-title="潮汐记忆体" data-author="苏砚">
+        <div class="book-cover">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=500&q=70" alt="《潮汐记忆体》科幻小说封面：蓝色地球与空间网络光束" loading="lazy" width="500" height="667">
+          <span class="tag new">科幻 · 新作</span>
+        </div>
+        <div class="book-body">
+          <h3>潮汐记忆体</h3>
+          <p>记忆可以被存储与交易的时代，一名修复师发现了不该存在的第七段潮汐。</p>
+          <div class="meta-line"><span>苏砚</span><span>连载 · 74 万字</span></div>
+          <div class="card-actions">
+            <button class="btn-ghost like-btn" data-count="276"><span>赞</span> <b class="num">276</b></button>
+            <button class="btn-ghost fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-cat="玄幻" data-title="荒北铸剑师" data-author="陆青崖">
+        <div class="book-cover">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=500&q=70" alt="《荒北铸剑师》玄幻小说封面：荒原尽头冷色调的天空与山脊" loading="lazy" width="500" height="667">
+          <span class="tag">玄幻 · 连载</span>
+        </div>
+        <div class="book-body">
+          <h3>荒北铸剑师</h3>
+          <p>无灵根的少年靠一把铁锤立命，在荒北边城淬出属于凡人的剑意。</p>
+          <div class="meta-line"><span>陆青崖</span><span>连载 · 202 万字</span></div>
+          <div class="card-actions">
+            <button class="btn-ghost like-btn" data-count="231"><span>赞</span> <b class="num">231</b></button>
+            <button class="btn-ghost fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="book-card" data-cat="都市" data-title="六楼的通宵琴房" data-author="何知晓">
+        <div class="book-cover">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=500&q=70" alt="《六楼的通宵琴房》都市小说封面：暖色灯光下的钢琴键盘" loading="lazy" width="500" height="667">
+          <span class="tag">都市 · 治愈</span>
+        </div>
+        <div class="book-body">
+          <h3>六楼的通宵琴房</h3>
+          <p>旧楼拆迁在即，四个陌生人的深夜练琴声，意外成了彼此的锚点。</p>
+          <div class="meta-line"><span>何知晓</span><span>连载 · 88 万字</span></div>
+          <div class="card-actions">
+            <button class="btn-ghost like-btn" data-count="154"><span>赞</span> <b class="num">154</b></button>
+            <button class="btn-ghost fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="rank">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Ranking</span>
+      <h2>游窑小说网人气榜单</h2>
+      <p>榜单依据七日新增收藏、追更完成率与读者评分综合计算，每周一上午更新。以下数据为平台内部统计口径，供读者选书参考。</p>
+    </div>
+    <div class="cols-2">
+      <div class="rank-panel">
+        <ol class="rank-list">
+          <li><div><div class="rank-title">云舟问道录</div><div class="rank-sub">仙侠 · 沈砚秋 · 评分 9.4</div></div><span class="rank-num">综合 9.61</span></li>
+          <li><div><div class="rank-title">第九夜书信</div><div class="rank-sub">悬疑 · 顾沉舟 · 评分 9.2</div></div><span class="rank-num">综合 9.47</span></li>
+          <li><div><div class="rank-title">星穹纪元</div><div class="rank-sub">玄幻 · 青川客 · 评分 9.1</div></div><span class="rank-num">综合 9.33</span></li>
+          <li><div><div class="rank-title">长安市井记</div><div class="rank-sub">历史 · 白鹤川 · 评分 9.0</div></div><span class="rank-num">综合 9.05</span></li>
+          <li><div><div class="rank-title">潮汐记忆体</div><div class="rank-sub">科幻 · 苏砚 · 评分 8.9</div></div><span class="rank-num">综合 8.92</span></li>
+          <li><div><div class="rank-title">深夜十二点的便利店</div><div class="rank-sub">都市 · 林见鹿 · 评分 8.8</div></div><span class="rank-num">综合 8.76</span></li>
+          <li><div><div class="rank-title">荒北铸剑师</div><div class="rank-sub">玄幻 · 陆青崖 · 评分 8.7</div></div><span class="rank-num">综合 8.60</span></li>
+          <li><div><div class="rank-title">六楼的通宵琴房</div><div class="rank-sub">都市 · 何知晓 · 评分 8.6</div></div><span class="rank-num">综合 8.44</span></li>
+        </ol>
+      </div>
+      <div class="panel">
+        <h3>榜单背后的三个维度</h3>
+        <p>游窑小说网的榜单并不只看点击量，而是把“读到最新章的人数”“连续追更的天数”和“读完后的评分”放在一起衡量。这样做的目的，是让慢热但扎实的作品也有机会被看见。</p>
+        <ul class="feature-list">
+          <li><span class="dot" aria-hidden="true"></span><span><b>追更完成率</b>：读者从开篇读至最新章的比例，反映节奏与吸引力。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>七日收藏增速</b>：新书能否持续获得关注的重要信号。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>真实评分</b>：仅统计读完十章以上的读者评分，减少情绪化打分。</span></li>
+        </ul>
+        <p>如果你更在意文字质感，建议直接查看“口碑榜”；若偏爱快节奏，可以关注“更新勤更榜”。两个榜单在游窑小说网首页均可一键切换。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Why Youyao</span>
+      <h2>为什么读者把游窑小说网放进收藏夹</h2>
+      <p>我们把“读起来舒服”当成最重要的产品指标。从首屏加载到翻章衔接，每个细节都围绕长时间阅读来设计。</p>
+    </div>
+    <div class="cols-2">
+      <div class="panel">
+        <h3>清爽阅读，专注故事本身</h3>
+        <p>游窑小说网的阅读页默认去除弹窗与悬浮广告，字体、行距、背景色三档可调，夜间模式降低蓝光。章节之间采用无缝翻页，读到末尾自动衔接下一章，不用反复回目录。</p>
+        <p>考虑到通勤场景，我们为移动端做了弱网优化：正文优先加载，图片与评论延后渲染，地铁里也能稳定翻页。断点续读会记住你的进度，换设备登录后从上次那一句继续。</p>
+        <h3>作者与读者，距离更近</h3>
+        <p>每本书的章节末尾都开放评论区与投票，作者可以置顶自己的创作说明。游窑小说网鼓励作者与读者在“作者的话”里交流设定与剧情走向，让追更不只是单向的等待。</p>
+      </div>
+      <div class="panel">
+        <ul class="feature-list">
+          <li><span class="dot" aria-hidden="true"></span><span><b>无干扰阅读</b>：坐拥清爽排版，翻页流畅，长章节不卡顿。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>多端同步</b>：手机、平板、电脑的书架与进度实时一致。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>更新提醒</b>：订阅作品更新后，可接收章节上新提示。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>内容审核</b>：人工与系统双重把关，减少低质与重复内容。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>原创保护</b>：作品登记与侵权申诉通道，保障作者权益。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>真实榜单</b>：以追更与评分为核心指标，避免流量注水。</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Updates</span>
+      <h2>平台动态与上新资讯</h2>
+      <p>游窑小说网近期在内容策划、作者扶持与阅读体验上的进展，按时间倒序排列。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <time datetime="2026-12-03">2026年12月3日</time>
+        <strong>冬季“长夜书单”专题上线</strong>
+        <p>围绕冬夜与雪景，我们挑选了十二部适合深夜阅读的作品，涵盖悬疑、都市与仙侠。专题页提供一键加入书架功能，方便读者在一个周末里连续读完一条完整的人物线。</p>
+      </li>
+      <li>
+        <time datetime="2026-11-18">2026年11月18日</time>
+        <strong>阅读器新增“段落高亮”与“摘录本”</strong>
+        <p>长按任意段落可保存到个人摘录本，支持按书分类。许多读者用这个功能记录人物关系与伏笔，阅读悬疑与历史题材时尤其顺手。</p>
+      </li>
+      <li>
+        <time datetime="2026-10-27">2026年10月27日</time>
+        <strong>新人作者计划开放第三期报名</strong>
+        <p>面向首次在游窑小说网发布长篇小说并有完整大纲的作者，提供编辑一对一选题辅导、首页新人推荐位与创作期答疑，帮助新作更快找到第一批发读者。</p>
+      </li>
+      <li>
+        <time datetime="2026-09-15">2026年9月15日</time>
+        <strong>榜单算法调整说明</strong>
+        <p>本次调整提高了“追更完成率”的权重，并降低了单日点击波动的影响，使榜单更能反映作品的长期吸引力。调整后，历史与科幻题材的优质长线作品排名有明显提升。</p>
+      </li>
+      <li>
+        <time datetime="2026-08-06">2026年8月6日</time>
+        <strong>移动端书架默认同步优化</strong>
+        <p>桌面端阅读的进度、收藏与点赞状态现在可以在移动端即时呈现，解决了多设备切换时偶尔需要手动定位章节的问题。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2>关于游窑小说网的常见问题</h2>
+      <p>点击问题即可展开答案，了解更多关于阅读、收藏与作者入驻的细节。</p>
+    </div>
+    <div class="faq" id="faqBox">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">游窑小说网上的小说可以免费阅读吗？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>平台上的作品以免费章节为主体，读者无需付费即可阅读大部分正文。部分作者会设置少量番外或特别篇作为完结回馈，相关内容均会在作品页明确标注，不影响主线剧情的正常阅读。</p><p>我们建议读者在开始阅读前先查看作品状态与更新频率，连载中的作品通常每周更新三到五次。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何把喜欢的小说加入书架？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>在书库卡片或作品详情页点击“收藏”按钮，按钮状态会立即变为已收藏并显示提示，作品随即进入你的个人书架。收藏记录在多端之间同步，方便你在手机和电脑之间切换阅读。</p><p>如果误操作，再点一次即可取消收藏，书架会即时刷新，不会留下空条目。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">搜索引擎能收录我的作品吗？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。游窑小说网的公开作品页面采用语义化结构，包含作品标题、作者、题材、简介与章节列表等基础信息，便于搜索引擎理解内容，也让潜在读者更准确地找到你的书。</p><p>作者可在作品设置中自行填写简介与关键词，描述准确、突出设定特色的作品通常更容易获得自然流量。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">新作者如何提高首周曝光？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>首先保证开篇三章的完整性，让读者在第一章就理解主角的处境与想要改变的东西。其次坚持稳定更新，连续两周的规律更新会显著提升作品列表页的排序权重。</p><p>此外，主动在评论区回复读者、认真维护人物设定与伏笔说明，也有助于提升追更完成率，带来更持久的口碑积累。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">阅读进度会丢失吗？<span class="ic" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>游窑小说网会在你翻页时自动记录章节与段落位置，联网状态下实时上传。若在弱网环境中阅读，进度会在恢复连接后自动补传，不会出现要点回目录重新找章节的情况。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="cta">
+      <h2>把你的故事，交给游窑小说网的读者</h2>
+      <p>无论你写的是星际远征、市井烟火，还是山海之间的剑与舟，这里都有一套完整的发布、更新与反馈流程。提交作品信息后，编辑会在三个工作日内给出选题反馈。</p>
+      <div class="cta-actions">
+        <button class="btn-solid" id="joinBtn" type="button">申请作者入驻</button>
+        <a class="btn-line" href="#books">先逛逛书库</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>游窑小说网</h4>
+        <p class="about">游窑小说网是一个原创网络文学阅读与创作平台，提供玄幻、都市、仙侠、悬疑、历史、科幻等题材的在线小说阅读服务，坚持清爽排版与真实榜单，让好故事被更多人读到。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#books">热门书库</a></li>
+          <li><a href="#rank">人气榜单</a></li>
+          <li><a href="#why">平台特色</a></li>
+          <li><a href="#news">更新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材分类</h4>
+        <ul>
+          <li><a href="#books">玄幻小说</a></li>
+          <li><a href="#books">都市小说</a></li>
+          <li><a href="#books">仙侠小说</a></li>
+          <li><a href="#books">悬疑小说</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">作者入驻</a></li>
+          <li><button class="btn-ghost" id="copyBtn" type="button" style="padding:.1rem .6rem">复制本站链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 游窑小说网 youyaoxs.com 保留所有权利</span>
+      <span>原创文学 · 在线阅读 · 清爽排版</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"游窑小说网",
+  "alternateName":"游窑小说网_原创小说在线阅读",
+  "url":"https://www.youyaoxs.com/",
+  "description":"游窑小说网是专注原创网络文学的小说阅读平台，提供玄幻、都市、仙侠、悬疑等免费小说在线阅读、人气排行榜与章节更新。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.youyaoxs.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"游窑小说网",
+  "url":"https://www.youyaoxs.com/",
+  "description":"原创网络文学阅读与创作平台，支持多题材小说在线阅读。",
+  "foundingDate":"2019"
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 题材筛选 */
+  var filters=document.getElementById('filters');
+  var grid=document.getElementById('bookGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.book-card'));
+  var activeCat='all';
+  var keyword='';
+  function applyFilter(){
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=(activeCat==='all'||card.dataset.cat===activeCat);
+      var text=(card.dataset.title+' '+card.dataset.author+' '+card.dataset.cat).toLowerCase();
+      var kwOk=(keyword===''||text.indexOf(keyword)>-1);
+      var ok=catOk&&kwOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    var hint=grid.querySelector('.empty-hint');
+    if(shown===0){
+      if(!hint){
+        hint=document.createElement('div');
+        hint.className='empty-hint';
+        grid.appendChild(hint);
+      }
+      hint.textContent='没有找到与「'+(keyword||activeCat)+'」匹配的作品，换一个题材或关键词试试。';
+    }else if(hint){
+      hint.remove();
+    }
+  }
+  filters.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn)return;
+    Array.prototype.forEach.call(filters.querySelectorAll('.chip'),function(c){
+      c.setAttribute('aria-pressed','false');
+    });
+    btn.setAttribute('aria-pressed','true');
+    activeCat=btn.dataset.cat;
+    applyFilter();
+  });
+
+  /* 搜索过滤 */
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    keyword=searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(keyword){
+      showToast('已筛选「'+searchInput.value.trim()+'」相关作品');
+      document.getElementById('books').scrollIntoView({behavior:'smooth',block:'start'});
+    }else{
+      showToast('请输入书名、作者或题材关键词');
+    }
+  });
+
+  /* 点赞 */
+  grid.addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    if(like){
+      var num=like.querySelector('.num');
+      var base=parseInt(like.dataset.count,10);
+      var liked=like.classList.toggle('liked');
+      num.textContent=liked?(base+1):base;
+      like.setAttribute('aria-pressed',liked?'true':'false');
+      showToast(liked?'已点赞，感谢你的支持':'已取消点赞');
+      return;
+    }
+    var fav=e.target.closest('.fav-btn');
+    if(fav){
+      var on=fav.classList.toggle('liked');
+      fav.setAttribute('aria-pressed',on?'true':'false');
+      fav.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入书架，可在个人书架查看':'已从书架移除');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqBox=document.getElementById('faqBox');
+  faqBox.addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q)return;
+    var item=q.parentElement;
+    var ans=item.querySelector('.faq-a');
+    var opened=item.classList.toggle('open');
+    q.setAttribute('aria-expanded',opened?'true':'false');
+    if(opened){
+      ans.style.maxHeight=ans.scrollHeight+40+'px';
+    }else{
+      ans.style.maxHeight='0px';
+    }
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本站链接已复制到剪贴板');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 作者入驻提示 */
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    showToast('作者入驻通道已开放，请在稿件说明中附上书名与大纲');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>560){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
